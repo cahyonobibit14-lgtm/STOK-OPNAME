@@ -1,0 +1,21 @@
+📊 *REKAP STOK OPNAME HARIAN*
+🏢 *Outlet:* [Nama Outlet / Cabang]
+📅 *Tanggal:* [YYYY-MM-DD] | *Shift:* [Pagi / Sore / Malam]
+👤 *Petugas:* [Nama User] ([Role])
+
+💰 *RINGKASAN NILAI STOK*
+• Nilai Stok Sistem: Rp[Nilai_Sistem]
+• Nilai Stok Fisik: Rp[Nilai_Fisik]
+• *Total Selisih Rupiah:* [Rp_Selisih_Total]
+
+📦 *SELISIH RUPIAH PER KATEGORI*
+• Bahan Baku Segar / Daging: [Rp_Selisih_Kat_1] ([X] item selisih)
+• Premix & Bumbu: [Rp_Selisih_Kat_2] ([X] item selisih)
+• Bahan Kering / Gudang: [Rp_Selisih_Kat_3] ([X] item selisih)
+• Minuman: [Rp_Selisih_Kat_4] ([X] item selisih)
+• Kemasan: [Rp_Selisih_Kat_5] ([X] item selisih)
+• Pembersih / Operasional: [Rp_Selisih_Kat_6] ([X] item selisih)
+
+⚠️ *PERLU PERHATIAN (ORDER / HABIS)*
+• [Nama Item 1] ([Stok_Fisik] [Satuan]) — [HABIS / ORDER]
+• [Nama Item 2] ([Stok_Fisik] [Satuan]) — [HABIS / ORDER]
